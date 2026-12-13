@@ -2,7 +2,7 @@
 """Derived wallpaper assets for Minimal Glass.
 
 - build/blur/<file>:  480x270, blurred and slightly saturated, for the frosted surfaces (no backdrop-filter on Cobalt).
-- build/thumb/<file>: 800x450 sharp thumbnail, for the Fondo picker and the Preferencias preview pane.
+- build/thumb/<file>: 800x450 sharp thumbnail, for the Wallpaper picker and the Preferences preview pane.
 - build/thumb/gallery.jpg: a 2x2 mosaic standing for the rotating gallery.
 Every wallpaper is centre-cropped to 16:9 like `background-size: cover`. `tv.sh assets` uploads both folders.
 """
@@ -12,7 +12,7 @@ from PIL import Image, ImageEnhance, ImageFilter
 
 BLUR = (480, 270)
 THUMB = (800, 450)
-MOSAIC = ["beach-path.jpg", "cloud-coffee.jpg", "lighthouse-2.jpg", "sunset.jpg"]
+MOSAIC = ["beach-path.jpg", "pink-clouds.jpg", "lighthouse-2.jpg", "horizon.jpg"]
 
 
 def cover(src, size):

@@ -15,32 +15,213 @@
   // (/APPS/hisenseUI_applications/UI/art/cache): file:///hisenseUI paints, so no HTTP server is needed.
   var WALL_BASE = "file:///hisenseUI/var/local/artCache/minimal-glass/";
   var GALLERY = [
-    { id: "beach-path", label: "Camino de playa", file: "beach-path.jpg" },
-    { id: "cat-vibin", label: "Gato zen", file: "cat-vibin.jpg" },
-    { id: "city-harbor", label: "Puerto urbano", file: "city-harbor.jpg" },
-    { id: "cloud-coffee", label: "Caf\u00e9 y nubes", file: "cloud-coffee.jpg" },
-    { id: "clouds-3", label: "Nubes", file: "clouds-3.jpg" },
-    { id: "cold-alley", label: "Calle fr\u00eda", file: "cold-alley.jpg" },
-    { id: "dominik-mayer-25", label: "Dominik Mayer", file: "dominik-mayer-25.jpg" },
-    { id: "gentlemen-sunset", label: "Caballeros al sol", file: "gentlemen-sunset.jpg" },
-    { id: "kitty", label: "Kitty", file: "kitty.jpg" },
-    { id: "knight-sit", label: "Caballero sentado", file: "knight-sit.jpg" },
-    { id: "knight-templar", label: "Templario", file: "knight-templar.jpg" },
-    { id: "lighthouse-2", label: "Faro", file: "lighthouse-2.jpg" },
-    { id: "math", label: "Matem\u00e1ticas", file: "math.jpg" },
-    { id: "totoro-sunflowers", label: "Totoro", file: "my-neighbor-totoro-sunflowers.jpg" },
-    { id: "panes", label: "Cristales", file: "panes.jpg" },
-    { id: "pistachio-tea", label: "T\u00e9 pistacho", file: "pistachio-tea.jpg" },
-    { id: "sunset", label: "Atardecer", file: "sunset.jpg" },
-    { id: "voyager-8", label: "Voyager", file: "voyager-8.jpg" }
+    { id: "3d-model", label: "3d model", file: "3d-model.jpg" },
+    { id: "abstract-swirls", label: "Abstract swirls", file: "abstract-swirls.jpg" },
+    { id: "aesthetic", label: "Aesthetic", file: "aesthetic.jpg" },
+    { id: "asian-village", label: "Asian village", file: "asian-village.jpg" },
+    { id: "astronaut", label: "Astronaut", file: "astronaut.jpg" },
+    { id: "basement", label: "Basement", file: "basement.jpg" },
+    { id: "beach-path", label: "Beach path", file: "beach-path.jpg" },
+    { id: "beach", label: "Beach", file: "beach.jpg" },
+    { id: "black-hole", label: "Black hole", file: "black-hole.jpg" },
+    { id: "blue-landscape", label: "Blue landscape", file: "blue-landscape.jpg" },
+    { id: "bluehour", label: "Bluehour", file: "bluehour.jpg" },
+    { id: "bsod", label: "Bsod", file: "bsod.jpg" },
+    { id: "bunnies-road", label: "Bunnies road", file: "bunnies-road.jpg" },
+    { id: "cabin-2", label: "Cabin 2", file: "cabin-2.jpg" },
+    { id: "cabin-3", label: "Cabin 3", file: "cabin-3.jpg" },
+    { id: "cabin", label: "Cabin", file: "cabin.jpg" },
+    { id: "car-wreck", label: "Car wreck", file: "car-wreck.jpg" },
+    { id: "cartoon-castle", label: "Cartoon castle", file: "cartoon-castle.jpg" },
+    { id: "castle", label: "Castle", file: "castle.jpg" },
+    { id: "cat-in-clouds", label: "Cat in clouds", file: "cat-in-clouds.jpg" },
+    { id: "city-harbor", label: "City harbor", file: "city-harbor.jpg" },
+    { id: "city-horizon", label: "City horizon", file: "city-horizon.jpg" },
+    { id: "city-on-water", label: "City on water", file: "city-on-water.jpg" },
+    { id: "city", label: "City", file: "city.jpg" },
+    { id: "clearing", label: "Clearing", file: "clearing.jpg" },
+    { id: "clouds-2", label: "Clouds 2", file: "clouds-2.jpg" },
+    { id: "clouds-3", label: "Clouds 3", file: "clouds-3.jpg" },
+    { id: "clouds-4", label: "Clouds 4", file: "clouds-4.jpg" },
+    { id: "clouds-5", label: "Clouds 5", file: "clouds-5.jpg" },
+    { id: "cool", label: "Cool", file: "cool.jpg" },
+    { id: "corals-fish-underwater", label: "Corals fish underwater", file: "corals-fish-underwater.jpg" },
+    { id: "cottages-river", label: "Cottages river", file: "cottages-river.jpg" },
+    { id: "crane", label: "Crane", file: "crane.jpg" },
+    { id: "dark-forest", label: "Dark forest", file: "dark-forest.jpg" },
+    { id: "dark-star", label: "Dark star", file: "dark-star.jpg" },
+    { id: "dark-waves", label: "Dark waves", file: "dark-waves.jpg" },
+    { id: "deer-glade", label: "Deer glade", file: "deer-glade.jpg" },
+    { id: "diner-lonely-road", label: "Diner lonely road", file: "diner-lonely-road.jpg" },
+    { id: "dino", label: "Dino", file: "dino.jpg" },
+    { id: "disco", label: "Disco", file: "disco.jpg" },
+    { id: "dominik-mayer-10", label: "Dominik mayer 10", file: "dominik-mayer-10.jpg" },
+    { id: "dominik-mayer-11", label: "Dominik mayer 11", file: "dominik-mayer-11.jpg" },
+    { id: "dominik-mayer-12", label: "Dominik mayer 12", file: "dominik-mayer-12.jpg" },
+    { id: "dominik-mayer-16", label: "Dominik mayer 16", file: "dominik-mayer-16.jpg" },
+    { id: "dominik-mayer-18", label: "Dominik mayer 18", file: "dominik-mayer-18.jpg" },
+    { id: "dominik-mayer-5", label: "Dominik mayer 5", file: "dominik-mayer-5.jpg" },
+    { id: "dominik-mayer-9", label: "Dominik mayer 9", file: "dominik-mayer-9.jpg" },
+    { id: "dragon", label: "Dragon", file: "dragon.jpg" },
+    { id: "droplets", label: "Droplets", file: "droplets.jpg" },
+    { id: "eclipse", label: "Eclipse", file: "eclipse.jpg" },
+    { id: "fantasy-city", label: "Fantasy city", file: "fantasy-city.jpg" },
+    { id: "flower-branch", label: "Flower branch", file: "flower-branch.jpg" },
+    { id: "flower-field-3", label: "Flower field 3", file: "flower-field-3.jpg" },
+    { id: "flower-field", label: "Flower field", file: "flower-field.jpg" },
+    { id: "flower", label: "Flower", file: "flower.jpg" },
+    { id: "flowering-rain", label: "Flowering rain", file: "flowering-rain.jpg" },
+    { id: "flowers-10", label: "Flowers 10", file: "flowers-10.jpg" },
+    { id: "flowers-12", label: "Flowers 12", file: "flowers-12.jpg" },
+    { id: "flowers-14", label: "Flowers 14", file: "flowers-14.jpg" },
+    { id: "flowers-16", label: "Flowers 16", file: "flowers-16.jpg" },
+    { id: "flowers-19", label: "Flowers 19", file: "flowers-19.jpg" },
+    { id: "flowers-5", label: "Flowers 5", file: "flowers-5.jpg" },
+    { id: "flowers-7", label: "Flowers 7", file: "flowers-7.jpg" },
+    { id: "flowers-9", label: "Flowers 9", file: "flowers-9.jpg" },
+    { id: "flying-comets-clouds", label: "Flying comets clouds", file: "flying-comets-clouds.jpg" },
+    { id: "galaxy-waves", label: "Galaxy waves", file: "galaxy-waves.jpg" },
+    { id: "genshin-landscape", label: "Genshin landscape", file: "genshin-landscape.jpg" },
+    { id: "gentlemen-sunset", label: "Gentlemen sunset", file: "gentlemen-sunset.jpg" },
+    { id: "grandfather-tree", label: "Grandfather tree", file: "grandfather-tree.jpg" },
+    { id: "grassy-well", label: "Grassy well", file: "grassy-well.jpg" },
+    { id: "greenbus", label: "Greenbus", file: "greenbus.jpg" },
+    { id: "harbor", label: "Harbor", file: "harbor.jpg" },
+    { id: "haunted-house", label: "Haunted house", file: "haunted-house.jpg" },
+    { id: "hollow-knight", label: "Hollow knight", file: "hollow-knight.jpg" },
+    { id: "horizon-2", label: "Horizon 2", file: "horizon-2.jpg" },
+    { id: "horizon", label: "Horizon", file: "horizon.jpg" },
+    { id: "i-touch-this", label: "I touch this", file: "i-touch-this.jpg" },
+    { id: "isekai", label: "Isekai", file: "isekai.jpg" },
+    { id: "japan-alley", label: "Japan alley", file: "japan-alley.jpg" },
+    { id: "jellyfish", label: "Jellyfish", file: "jellyfish.jpg" },
+    { id: "kaiju", label: "Kaiju", file: "kaiju.jpg" },
+    { id: "keyboard-2", label: "Keyboard 2", file: "keyboard-2.jpg" },
+    { id: "keyboard", label: "Keyboard", file: "keyboard.jpg" },
+    { id: "kitchen", label: "Kitchen", file: "kitchen.jpg" },
+    { id: "knight-building", label: "Knight building", file: "knight-building.jpg" },
+    { id: "knight-sit", label: "Knight sit", file: "knight-sit.jpg" },
+    { id: "knight-templar", label: "Knight templar", file: "knight-templar.jpg" },
+    { id: "knights-radiant", label: "Knights radiant", file: "knights-radiant.jpg" },
+    { id: "koi", label: "Koi", file: "koi.jpg" },
+    { id: "koishi", label: "Koishi", file: "koishi.jpg" },
+    { id: "kusuriya", label: "Kusuriya", file: "kusuriya.jpg" },
+    { id: "lantern-light-room", label: "Lantern light room", file: "lantern-light-room.jpg" },
+    { id: "laundry", label: "Laundry", file: "laundry.jpg" },
+    { id: "lighthouse-2", label: "Lighthouse 2", file: "lighthouse-2.jpg" },
+    { id: "lighthouse", label: "Lighthouse", file: "lighthouse.jpg" },
+    { id: "lit-up-sky", label: "Lit up sky", file: "lit-up-sky.jpg" },
+    { id: "main-street", label: "Main street", file: "main-street.jpg" },
+    { id: "map", label: "Map", file: "map.jpg" },
+    { id: "marine-tunnel", label: "Marine tunnel", file: "marine-tunnel.jpg" },
+    { id: "minimalist-black-hole", label: "Minimalist black hole", file: "minimalist-black-hole.jpg" },
+    { id: "moon-beach", label: "Moon beach", file: "moon-beach.jpg" },
+    { id: "mountain-range", label: "Mountain range", file: "mountain-range.jpg" },
+    { id: "my-neighbor-totoro-sunflowers", label: "My neighbor totoro sunflowers", file: "my-neighbor-totoro-sunflowers.jpg" },
+    { id: "nature-valley-1", label: "Nature valley 1", file: "nature-valley-1.jpg" },
+    { id: "nature-valley-2", label: "Nature valley 2", file: "nature-valley-2.jpg" },
+    { id: "old-car", label: "Old car", file: "old-car.jpg" },
+    { id: "old-computer", label: "Old computer", file: "old-computer.jpg" },
+    { id: "paint", label: "Paint", file: "paint.jpg" },
+    { id: "painting", label: "Painting", file: "painting.jpg" },
+    { id: "panes", label: "Panes", file: "panes.jpg" },
+    { id: "pine", label: "Pine", file: "pine.jpg" },
+    { id: "pink-clouds", label: "Pink clouds", file: "pink-clouds.jpg" },
+    { id: "pitstop", label: "Pitstop", file: "pitstop.jpg" },
+    { id: "pixel-car", label: "Pixel car", file: "pixel-car.jpg" },
+    { id: "pixel-castle", label: "Pixel castle", file: "pixel-castle.jpg" },
+    { id: "pixel-earth", label: "Pixel earth", file: "pixel-earth.jpg" },
+    { id: "pixel-galaxy", label: "Pixel galaxy", file: "pixel-galaxy.jpg" },
+    { id: "pixel-napping", label: "Pixel napping", file: "pixel-napping.jpg" },
+    { id: "pixel-prairie", label: "Pixel prairie", file: "pixel-prairie.jpg" },
+    { id: "pixel-reading", label: "Pixel reading", file: "pixel-reading.jpg" },
+    { id: "plane-purple", label: "Plane purple", file: "plane-purple.jpg" },
+    { id: "platform", label: "Platform", file: "platform.jpg" },
+    { id: "pompeii", label: "Pompeii", file: "pompeii.jpg" },
+    { id: "puffy-stars", label: "Puffy stars", file: "puffy-stars.jpg" },
+    { id: "purple-horizon", label: "Purple horizon", file: "purple-horizon.jpg" },
+    { id: "purpled-night", label: "Purpled night", file: "purpled-night.jpg" },
+    { id: "railroad-2", label: "Railroad 2", file: "railroad-2.jpg" },
+    { id: "railroad-horizon", label: "Railroad horizon", file: "railroad-horizon.jpg" },
+    { id: "rainy-window", label: "Rainy window", file: "rainy-window.jpg" },
+    { id: "red-city", label: "Red city", file: "red-city.jpg" },
+    { id: "retro2-live", label: "Retro2 live", file: "retro2-live.jpg" },
+    { id: "sakura-gate", label: "Sakura gate", file: "sakura-gate.jpg" },
+    { id: "sakura-trees-over-river", label: "Sakura trees over river", file: "sakura-trees-over-river.jpg" },
+    { id: "samurai", label: "Samurai", file: "samurai.jpg" },
+    { id: "satellite", label: "Satellite", file: "satellite.jpg" },
+    { id: "scifi", label: "Scifi", file: "scifi.jpg" },
+    { id: "serenity", label: "Serenity", file: "serenity.jpg" },
+    { id: "shadow-shape-holo", label: "Shadow shape holo", file: "shadow-shape-holo.jpg" },
+    { id: "snowflakes", label: "Snowflakes", file: "snowflakes.jpg" },
+    { id: "snowy-train", label: "Snowy train", file: "snowy-train.jpg" },
+    { id: "soft-rose", label: "Soft rose", file: "soft-rose.jpg" },
+    { id: "sousou-no-frieren-flowers", label: "Sousou no frieren flowers", file: "sousou-no-frieren-flowers.jpg" },
+    { id: "space-2", label: "Space 2", file: "space-2.jpg" },
+    { id: "space-piano", label: "Space piano", file: "space-piano.jpg" },
+    { id: "space", label: "Space", file: "space.jpg" },
+    { id: "square-city", label: "Square city", file: "square-city.jpg" },
+    { id: "stall", label: "Stall", file: "stall.jpg" },
+    { id: "stay-vigil-by-pndora", label: "Stay vigil by pndora", file: "stay-vigil-by-pndora.jpg" },
+    { id: "storm", label: "Storm", file: "storm.jpg" },
+    { id: "stormlight-archive", label: "Stormlight archive", file: "stormlight-archive.jpg" },
+    { id: "street-4", label: "Street 4", file: "street-4.jpg" },
+    { id: "street", label: "Street", file: "street.jpg" },
+    { id: "subway", label: "Subway", file: "subway.jpg" },
+    { id: "sushi", label: "Sushi", file: "sushi.jpg" },
+    { id: "swirls", label: "Swirls", file: "swirls.jpg" },
+    { id: "sword", label: "Sword", file: "sword.jpg" },
+    { id: "tank", label: "Tank", file: "tank.jpg" },
+    { id: "temple", label: "Temple", file: "temple.jpg" },
+    { id: "toast", label: "Toast", file: "toast.jpg" },
+    { id: "tora", label: "Tora", file: "tora.jpg" },
+    { id: "tower", label: "Tower", file: "tower.jpg" },
+    { id: "train-sideview", label: "Train sideview", file: "train-sideview.jpg" },
+    { id: "train-station", label: "Train station", file: "train-station.jpg" },
+    { id: "tree-stump", label: "Tree stump", file: "tree-stump.jpg" },
+    { id: "tree", label: "Tree", file: "tree.jpg" },
+    { id: "trippy-purple", label: "Trippy purple", file: "trippy-purple.jpg" },
+    { id: "trolley", label: "Trolley", file: "trolley.jpg" },
+    { id: "underwater-deep", label: "Underwater deep", file: "underwater-deep.jpg" },
+    { id: "van-chilling", label: "Van chilling", file: "van-chilling.jpg" },
+    { id: "venice-market", label: "Venice market", file: "venice-market.jpg" },
+    { id: "vibrant-gate", label: "Vibrant gate", file: "vibrant-gate.jpg" },
+    { id: "village-gate", label: "Village gate", file: "village-gate.jpg" },
+    { id: "voxel-city", label: "Voxel city", file: "voxel-city.jpg" },
+    { id: "voxel-houses-monochrome", label: "Voxel houses monochrome", file: "voxel-houses-monochrome.jpg" },
+    { id: "voyager-10", label: "Voyager 10", file: "voyager-10.jpg" },
+    { id: "voyager-11", label: "Voyager 11", file: "voyager-11.jpg" },
+    { id: "voyager-12", label: "Voyager 12", file: "voyager-12.jpg" },
+    { id: "voyager-13", label: "Voyager 13", file: "voyager-13.jpg" },
+    { id: "voyager-14", label: "Voyager 14", file: "voyager-14.jpg" },
+    { id: "voyager-15", label: "Voyager 15", file: "voyager-15.jpg" },
+    { id: "voyager-16", label: "Voyager 16", file: "voyager-16.jpg" },
+    { id: "voyager-2", label: "Voyager 2", file: "voyager-2.jpg" },
+    { id: "voyager-20", label: "Voyager 20", file: "voyager-20.jpg" },
+    { id: "voyager-3", label: "Voyager 3", file: "voyager-3.jpg" },
+    { id: "voyager-4", label: "Voyager 4", file: "voyager-4.jpg" },
+    { id: "voyager-5", label: "Voyager 5", file: "voyager-5.jpg" },
+    { id: "voyager-6", label: "Voyager 6", file: "voyager-6.jpg" },
+    { id: "voyager-7", label: "Voyager 7", file: "voyager-7.jpg" },
+    { id: "voyager-8", label: "Voyager 8", file: "voyager-8.jpg" },
+    { id: "voyager-9", label: "Voyager 9", file: "voyager-9.jpg" },
+    { id: "wall", label: "Wall", file: "wall.jpg" },
+    { id: "wanderer", label: "Wanderer", file: "wanderer.jpg" },
+    { id: "waterfall", label: "Waterfall", file: "waterfall.jpg" },
+    { id: "waves", label: "Waves", file: "waves.jpg" },
+    { id: "whale", label: "Whale", file: "whale.jpg" },
+    { id: "wheat", label: "Wheat", file: "wheat.jpg" },
+    { id: "windows-xp", label: "Windows xp", file: "windows-xp.jpg" },
+    { id: "winter-flowers", label: "Winter flowers", file: "winter-flowers.jpg" },
+    { id: "yohoho", label: "Yohoho", file: "yohoho.jpg" }
   ];
   var ROTATE_MS = 10 * 60 * 1000;
   var SETTINGS_BACKDROP = true;
   var VERSION = "__MG_VERSION__";   // replaced by scripts/build.cjs with `git describe`
-  var PREF_ROWS = ["Ocultar apps", "Favoritas", "Reordenar favoritas", "Fondo", "Cambio autom\u00e1tico", "Acerca de"];
+  var PREF_ROWS = ["Hide apps", "Favorites", "Reorder favorites", "Wallpaper", "Auto switch", "About"];
   var SUB_SCREENS = ["hide", "edit", "reorder", "wall"];
-  var DIAS = ["domingo", "lunes", "martes", "mi\u00e9rcoles", "jueves", "viernes", "s\u00e1bado"];
-  var MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
+  var DAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+  var MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 
   var INPUT_ICONS = WALL_BASE + "inputs/";
   // Uniform dark tiles (scripts/app-icons.py), keyed by the app name lower-cased with non-alphanumerics
@@ -48,22 +229,22 @@
   var APP_ICONS = { tvchannels: "tvchannels.png", youtube: "youtube.png", netflix: "netflix.png", disney: "disney.png",
     primevideo: "prime.png", spotify: "spotify.png", spotifymusicpodcasts: "spotify.png", appletv: "appletv.png", hbomax: "hbomax.png",
     appstore: "appstore.png", tvbrowser: "browser.png", stremio: "stremio.png", twitch: "twitch.png", nuvio: "nuvio.png" };
-  // What is plugged into each input, its tile and its place in Entradas (keyed like APP_ICONS: "HDMI 1" -> "hdmi1")
-  var INPUTS = {
-    hdmi1: { label: "Switch 2", tile: "in-switch2.png" },
-    hdmi2: { label: "Switch", tile: "in-switch.png" },
-    hdmi3: { label: "HDMI 3", tile: "in-hdmi3.png" },
-    hdmi4: { label: "PC", tile: "in-pc.png" },
-    airplay: { label: "AirPlay", tile: "in-airplay.png" }
-  };
-  var INPUT_ORDER = ["airplay", "hdmi4", "hdmi1", "hdmi2", "hdmi3"];
-  // Todas: apps that sit after the inputs on their row, and the order of the remaining apps (keyed like APP_ICONS;
+  // Inputs are keyed by the TV's sourceId ("HDMI1", "AirPlay", ...). Names and device types come from the TV:
+  // the name you gave the input in the TV settings, else the HDMI-CEC device name, else "HDMI 1".
+  // INPUT_ORDER: sourceIds placed first; the rest follow with connected HDMI devices first, then the TV's order.
+  var INPUT_ORDER = [];
+  // All: apps that sit after the inputs on their row, and the order of the remaining apps (keyed like APP_ICONS;
   // apps not listed keep the TV's order after these)
   var INPUT_ROW_APPS = ["nuvio"];
   var APP_ORDER = ["appletv", "hbomax", "twitch", "spotify", "spotifymusicpodcasts", "appstore", "tvbrowser"];
-  // the consoles: the home switches to them when they power on (Preferencias > Cambio automático)
-  var AUTO_INPUTS = ["hdmi1", "hdmi2"];
+  // Auto switch (Preferences > Auto switch): null = every HDMI input with an HDMI-CEC device behind it;
+  // or a list of sourceIds, e.g. ["HDMI1"]. A fallback: devices that switch the TV themselves (CEC) still win.
+  var AUTO_INPUTS = null;
+  // TV input icon font name -> glyph-<name>.png (scripts/input-icons.py)
+  var INPUT_GLYPHS = { "v-op-ic-game": "game", "v-op-ic-hdmi": "hdmi", "v-op-ic-tv": "tv", "v-op-ic-airplay": "airplay",
+    "v-op-ic-cast": "mirror", "v-op-ic-content-sharing": "media", "v-op-ic-music": "music", "v-op-ic-avs": "av" };
   var AUTO_SWITCH_MS = 5000;
+  var SIGNAL_POLL_MS = 2000;   // input list re-read while the home shows (a signal change is not known to emit an event)
   // Measured on Q0804: file:///hisenseUI/... paints (it resolves through the UI's var/local symlinks),
   // as do the bridge and PNG/JPEG data: URIs; direct file:///APPS/... paths do not.
   var LOCAL_ICON = /^(var\/local\/storeAppIcon\/|file:\/\/\/hisenseUI\/|http:\/\/127\.0\.0\.1:8770\/|data:image\/(png|jpeg|webp);base64,)/i;
@@ -72,7 +253,7 @@
     root.AlvidaaNativeComponent = function (sdk) {
         try { return buildComponent(sdk); }
         catch (error) {
-            var message = "Error de f\u00e1brica: " + String(error && error.message || error);
+            var message = "Factory error: " + String(error && error.message || error);
             root.AlvidaaHomeError = message;
             return {
                 name: "Launcher",
@@ -86,7 +267,7 @@
 
     function buildComponent(sdk) {
     var keys = sdk.key.KEYMAP;
-    var TOP = ["Inicio", "Todas", "Ajustes", "Preferencias"];
+    var TOP = ["Home", "All", "Settings", "Preferences"];
 
     function id(app) { return String(app.appId); }
     function appKey(app) { return String(app.appName || "").toLowerCase().replace(/[^a-z0-9]/g, ""); }
@@ -96,6 +277,14 @@
       return [input.hasSignal, input.has_signal, input.isSignal, input.is_signal].some(function (v) {
         return v === true || v === 1 || v === "1" || v === "true";
       });
+    }
+    function isHdmi(input) { return /^HDMI\d+$/i.test(String(input && input.sourceId)); }
+    // only physical inputs mean something by "signal": AirPlay and the sharing inputs always report one
+    function isPhysical(input) { return input.sourceType === "physicalInput" || isHdmi(input); }
+    function autoEligible(input) {
+      if (!input || input.sourceId == null) return false;
+      if (AUTO_INPUTS) return AUTO_INPUTS.indexOf(String(input.sourceId)) >= 0;
+      return isHdmi(input) && typeof input.deviceName === "string" && input.deviceName.trim() !== "";
     }
     function load() {
       try {
@@ -120,10 +309,10 @@
       return fixedFile(mode);
     }
     function wallpaperLabel(mode) {
-      if (mode === "gallery") return "Galer\u00eda";
-      if (mode === "none") return "Ninguno";
+      if (mode === "gallery") return "Gallery";
+      if (mode === "none") return "None";
       for (var i = 0; i < GALLERY.length; i++) if (GALLERY[i].id === mode) return GALLERY[i].label;
-      return "Galer\u00eda";
+      return "Gallery";
     }
 
     function readEulaLog() {
@@ -190,7 +379,7 @@
         return {
           apps: [], sources: [], view: "home", zone: "shelf", index: 0,
           now: new Date(), width: root.innerWidth || 1920,
-          status: "Arrancando servicios\u2026",
+          status: "Starting services\u2026",
           favorites: Array.isArray(prefs.favorites) ? prefs.favorites.map(String) : null,
           hidden: Array.isArray(prefs.hidden) ? prefs.hidden.map(String) : [],
           moving: false,
@@ -230,15 +419,15 @@
             });
             vm.sources = data.sources.filter(function (input) { return input && input.sourceId != null; });
             vm.status = data.errors.length ? data.errors.join("; ") :
-              data.waiting ? "Esperando datos de la TV\u2026" :
-              "Nativo \u00b7 " + vm.apps.length + " apps \u00b7 " + vm.sources.length + " entradas";
+              data.waiting ? "Waiting for TV data\u2026" :
+              "Native \u00b7 " + vm.apps.length + " apps \u00b7 " + vm.sources.length + " inputs";
             vm.clamp();
             vm.watchSignals();
             });
             this._platform.start();
           } catch (error) {
             root.AlvidaaHomeError = "start: " + String(error && error.message || error);
-            this.status = "Fallo al iniciar: " + String(error && error.message || error);
+            this.status = "Failed to start: " + String(error && error.message || error);
           }
           // the clock shows minutes; only touching `now` on a new minute avoids re-rendering every second
           this._clock = setInterval(function () {
@@ -246,6 +435,24 @@
             if (d.getMinutes() !== vm.now.getMinutes()) vm.now = d;
           }, 1000);
           this._rotateTimer = setInterval(function () { vm.rotate(); }, ROTATE_MS);
+          // Poll only the input list (local SDK) and touch `sources` only when a physical input's signal, name or
+          // CEC device changes (green dot, tile name), so an idle home does not re-render every poll
+          function inputsSignature(list) {
+            return list.filter(function (input) { return input && input.sourceId != null && isPhysical(input); })
+              .map(function (input) { return [input.sourceId, signalOf(input), input.rename, input.deviceName].join("|"); }).join(";");
+          }
+          this._signalPoll = setInterval(function () {
+            if (!vm._running) return;
+            try {
+              var response = sdk.me.req("all-inputs").getData("getAllInputsData");
+              var list = response && response.result;
+              if (!Array.isArray(list)) return;
+              vm.watchSignals(list);
+              if (inputsSignature(list) !== inputsSignature(vm.sources)) {
+                vm.sources = list.filter(function (input) { return input && input.sourceId != null; });
+              }
+            } catch (error) { root.AlvidaaHomeError = "signal poll: " + String(error && error.message || error); }
+          }, SIGNAL_POLL_MS);
           this._resize = function () { vm.width = root.innerWidth || 1920; };
           if (root.addEventListener) root.addEventListener("resize", this._resize);
           this.routeFocus();
@@ -363,12 +570,61 @@
           if (this._fade) this._fade.forEach(clearTimeout);
           this._fade = null;
         },
+        // Auto switch (Preferences > Auto switch): an auto-eligible input (see AUTO_INPUTS) that gains signal while
+        // the home is on screen gets a toast, then its input after AUTO_SWITCH_MS. OK switches now, any other key cancels.
+        liveAutoInputs: function (sources) {
+          var vm = this, live = {}, order = [];
+          (sources || []).forEach(function (source) {
+            if (!autoEligible(source) || !signalOf(source)) return;
+            var key = String(source.sourceId);
+            if (live[key]) return;
+            live[key] = { key: key, sourceId: source.sourceId, name: vm.sourceName(source) };
+            order.push(key);
+          });
+          live.__order = order;
+          return live;
+        },
+        // Names of the inputs auto switch watches, for the Preferences pane
+        autoInputNames: function () {
+          var vm = this;
+          return this.sources.filter(autoEligible).map(function (source) { return vm.sourceName(source); });
+        },
+        watchSignals: function (sources) {
+          var live = this.liveAutoInputs(sources || this.sources), previous = this._live;
+          this._live = live;
+          if (!previous) return;   // baseline: a device already on when the home appeared never switches
+          if (this.pendingInput && !live[this.pendingInput.key]) this.cancelAutoSwitch(false);
+          if (!this._running || !this.autoSwitch || this.pendingInput) return;
+          if (!sdk.router.isCurrentPathEqualTo("/Launcher")) return;
+          for (var i = 0; i < live.__order.length; i++) {
+            var key = live.__order[i];
+            if (!previous[key]) { this.startAutoSwitch(live[key]); return; }
+          }
+        },
+        startAutoSwitch: function (input) {
+          var vm = this;
+          this.cancelAutoSwitch(false);
+          this.pendingInput = input;
+          this._autoTimer = setTimeout(function () {
+            vm._autoTimer = null;
+            if (vm.pendingInput !== input) return;
+            // settings opened over the home in the meantime: the home is not showing, so do not switch
+            vm.cancelAutoSwitch(sdk.router.isCurrentPathEqualTo("/Launcher"));
+          }, AUTO_SWITCH_MS);
+        },
+        cancelAutoSwitch: function (now) {
+          var vm = this, input = this.pendingInput;
+          clearTimeout(this._autoTimer);
+          this._autoTimer = null;
+          this.pendingInput = null;
+          if (now && input && this._platform) this.run(function () { return vm._platform.changeSource(input.sourceId); });
+        },
         announce: function () {
           try {
             if (!sdk.tts || !sdk.tts.isEnable() || !sdk.router.isCurrentPathEqualTo("/Launcher")) return;
             var item = this.zone === "top" ? TOP[this.index] : this.list()[this.index];
             var label = typeof item === "string" ? item : item && (item.appName || this.sourceName(item));
-            if (label) sdk.tts.speak((this.moving ? "Moviendo " : "") + label);
+            if (label) sdk.tts.speak((this.moving ? "Moving " : "") + label);
           } catch (error) { root.AlvidaaHomeError = "announce: " + String(error); return undefined; }
         },
         stop: function () {
@@ -377,6 +633,7 @@
           if (this._platform) this._platform.stop();
           clearInterval(this._clock);
           clearInterval(this._rotateTimer);
+          clearInterval(this._signalPoll);
           if (root.document && root.document.body) root.document.body.removeEventListener("key-down", this._keyDown);
           if (root.AlvidaaKeyDown === this._keyDown) root.AlvidaaKeyDown = null;
           if (root.removeEventListener) root.removeEventListener("resize", this._resize);
@@ -387,7 +644,7 @@
             var q = this.$route && this.$route.query || {};
             if (q.focusArea === "input" || Number(q.value) === keys.SOURCE || Number(q.value) === keys.KEYPAD_INPUT ||
                 (sdk.apc.CMDMETHOD.KEY_INPUT_START != null && q.startLauncherFrom === sdk.apc.CMDMETHOD.KEY_INPUT_START)) {
-              // the remote's source key: Todas, focused on the first input (they follow the favorites)
+              // the remote's source key: All, focused on the first input (they follow the favorites)
               this.show("apps");
               this.index = this.shelf().length;
               this.clamp();
@@ -404,7 +661,7 @@
               favorites: this.favorites, hidden: this.hidden,
               wallMode: this.wallMode, wallIndex: this.wallIndex, autoSwitch: this.autoSwitch
             });
-          } catch (error) { this.status = "No pude guardar preferencias: " + error.message; }
+          } catch (error) { this.status = "Couldn't save preferences: " + error.message; }
         },
         localIcon: function (app) {
           var own = APP_ICONS[appKey(app)];
@@ -421,41 +678,55 @@
           }
           return "";
         },
-        sourceName: function (input) {
-          var label = input.rename || input.name || String(input.sourceId);
-          if (/^[A-Z]{2,4}[0-9]{4,}$/.test(label) && sdk.i18n && sdk.i18n.t) {
-            try { var translated = sdk.i18n.t(label); if (translated && translated !== label) return translated; }
-            catch (error) { root.AlvidaaHomeError = "i18n: " + String(error); return input.name || label; }
-            return input.name || label;
+        // A TV string that may be an i18n code ("LA0159" -> "Screen Sharing"); "HDMI1" reads "HDMI 1"
+        tvText: function (value, fallback) {
+          var text = String(value || "");
+          if (/^[A-Z]{2,4}[0-9]{4,}$/.test(text) && sdk.i18n && sdk.i18n.t) {
+            try { var translated = sdk.i18n.t(text); if (translated && translated !== text) return translated; }
+            catch (error) { root.AlvidaaHomeError = "i18n: " + String(error); }
+            return fallback || text;
           }
-          return label;
+          return text.replace(/^HDMI\s*(\d+)$/i, "HDMI $1");
         },
-        inputIcon: function (name) {
-          var n = String(name).toLowerCase(), hdmi = /hdmi\s*(\d)/.exec(n);
-          if (hdmi) return INPUT_ICONS + (Number(hdmi[1]) >= 1 && Number(hdmi[1]) <= 4 ? "hdmi" + hdmi[1] : "hdmi") + ".png";
-          if (/airplay/.test(n)) return INPUT_ICONS + "airplay.png";
-          if (/pantalla|screen|mirror|cast/.test(n)) return INPUT_ICONS + "mirror.png";
-          if (/m\u00fasica|musica|music|audio/.test(n)) return INPUT_ICONS + "music.png";
-          if (/contenido|content|media|dlna/.test(n)) return INPUT_ICONS + "media.png";
-          if (/^av\b|\bav$|compuest|composite/.test(n)) return INPUT_ICONS + "av.png";
-          if (/tv|channel|canal|antena/.test(n)) return INPUT_ICONS + "tv.png";
-          return INPUT_ICONS + "media.png";
+        // Your name for the input (TV settings) > the HDMI-CEC device name > the port ("HDMI 1")
+        sourceName: function (input) {
+          var name = input.name || String(input.sourceId);
+          var renamed = input.rename && input.rename !== input.name;
+          if (renamed) return this.tvText(input.rename, this.tvText(name));
+          if (typeof input.deviceName === "string" && input.deviceName.trim()) return input.deviceName.trim();
+          return this.tvText(name);
+        },
+        // The port under the name, when the name is not the port itself ("PS5" over "HDMI 1")
+        sourcePort: function (input, label) {
+          if (!isHdmi(input)) return "";
+          var port = this.tvText(input.name || String(input.sourceId));
+          return port !== label ? port : "";
+        },
+        inputGlyph: function (input) {
+          var glyph = INPUT_GLYPHS[input.icon];
+          if (!glyph) {
+            var hint = String(input.icon || "") + " " + String(input.deviceName || "");
+            glyph = /game|console|playstation|xbox|nintendo|switch/i.test(hint) ? "game"
+              : /\bpc\b|computer|laptop|monitor/i.test(hint) ? "pc"
+              : isHdmi(input) ? "hdmi" : /^AVS?$/i.test(input.sourceId) ? "av" : "media";
+          }
+          return INPUT_ICONS + "glyph-" + glyph + ".png";
         },
         inputTiles: function (all) {
           var vm = this;
           var tiles = this.sources.map(function (source, i) {
-            var name = vm.sourceName(source).replace(/^HDMI\s*(\d)$/i, "HDMI $1");
-            var key = name.toLowerCase().replace(/[^a-z0-9]/g, "");
-            var known = INPUTS[key];
-            var rank = INPUT_ORDER.indexOf(key);
+            var sid = String(source.sourceId), label = vm.sourceName(source);
+            var pinned = INPUT_ORDER.indexOf(sid);
+            var device = isHdmi(source) && !!(source.deviceName && String(source.deviceName).trim());
             return {
-              appId: "__alvidaa_input__" + String(source.sourceId),
-              appName: known ? known.label : name,
-              img: known ? WALL_BASE + "apps/" + known.tile : vm.inputIcon(name),
+              appId: "__alvidaa_input__" + sid,
+              appName: label,
+              __port: vm.sourcePort(source, label),
+              __glyph: vm.inputGlyph(source),
               __alvidaaSource: source,
-              __named: !!known,   // the tile already shows the device name
-              __key: key, __live: key !== "airplay" && signalOf(source),   // AirPlay always reports a signal
-              __rank: rank < 0 ? INPUT_ORDER.length + i : rank
+              __named: true,   // input tiles draw their own name
+              __key: sid, __live: isPhysical(source) && signalOf(source),
+              __rank: pinned >= 0 ? pinned : (device ? 100 : 200) + i
             };
           }).filter(function (tile) { return all || vm.hidden.indexOf(id(tile)) < 0; });
           tiles.sort(function (a, b) { return a.__rank - b.__rank; });
@@ -473,7 +744,7 @@
           }).filter(Boolean);
         },
         list: function () {
-          // Todas: the dock's favorites, then the inputs, then the other visible apps
+          // All: the dock's favorites, then the inputs, then the other visible apps
           if (this.view === "apps") {
             var favs = this.shelf(), favIds = favs.map(id);
             var rest = this.visibleApps().filter(function (app) { return favIds.indexOf(id(app)) < 0; });
@@ -490,11 +761,11 @@
           if (this.view === "wall") return this.wallItems();
           return this.shelf();
         },
-        // Fondo picker: the rotating gallery, each wallpaper, and no wallpaper
+        // Wallpaper picker: the rotating gallery, each wallpaper, and no wallpaper
         wallItems: function () {
-          return [{ wall: "gallery", label: "Galer\u00eda", thumb: "gallery.jpg" }].concat(GALLERY.map(function (g) {
+          return [{ wall: "gallery", label: "Gallery", thumb: "gallery.jpg" }].concat(GALLERY.map(function (g) {
             return { wall: g.id, label: g.label, thumb: g.file };
-          }), [{ wall: "none", label: "Ninguno" }]);
+          }), [{ wall: "none", label: "None" }]);
         },
         applyWall: function (mode) {
           this.cancelFade();
@@ -517,7 +788,7 @@
           });
           return { apps: apps, inputs: inputs, names: names };
         },
-        // Todas: favorites, inputs and the other apps each start on their own row of 6
+        // All: favorites, inputs and the other apps each start on their own row of 6
         appsLayout: function () {
           var favIds = this.shelf().map(id);
           var rowApps = this.visibleApps().filter(function (app) {
@@ -541,8 +812,8 @@
           var vm = this;
           try {
             var result = action();
-            if (result && typeof result.then === "function") result.catch(function (error) { vm.status = "Fallo: " + error.message; });
-          } catch (error) { this.status = "Fallo: " + error.message; }
+            if (result && typeof result.then === "function") result.catch(function (error) { vm.status = "Failed: " + error.message; });
+          } catch (error) { this.status = "Failed: " + error.message; }
         },
         isInput: function (item) { return !!(item && item.__alvidaaSource); },
         select: function () {
@@ -567,7 +838,7 @@
             return;
           }
           if (this.view === "prefs") {
-            // Cambio automático (row 4) toggles in place; Acerca de (row 5) has no screen
+            // Auto switch (row 4) toggles in place; About (row 5) has no screen
             this._prefsIndex = this.index;
             if (this.index === 0) this.show("hide");
             else if (this.index === 1) this.show("edit");
@@ -729,7 +1000,7 @@
           // --- home: clean corner clock, legible through a soft diagonal shade ---
           if (home) {
             var time = ("0" + this.now.getHours()).slice(-2) + ":" + ("0" + this.now.getMinutes()).slice(-2);
-            var longDate = DIAS[this.now.getDay()] + ", " + this.now.getDate() + " de " + MESES[this.now.getMonth()];
+            var longDate = DAYS[this.now.getDay()] + ", " + MONTHS[this.now.getMonth()] + " " + this.now.getDate();
             nodes.push(h("div", { style: {
               position: "absolute", left: "0", top: "0", width: "100%", height: "100%",
               background: "linear-gradient(240deg, rgba(8,10,14,.62) 0%, rgba(8,10,14,.25) 18%, rgba(8,10,14,0) 34%)"
@@ -776,15 +1047,15 @@
           var perRow = 6;
           var start = Math.floor(this.index / perRow) * perRow;
 
-          // --- Preferencias sub-screens: title and counter on top, a key legend at the bottom ---
+          // --- Preferences sub-screens: title and counter on top, a key legend at the bottom ---
           var summary = this.hiddenSummary();
           var currentLabel = this.wallMode === "gallery"
             ? GALLERY[((this.wallIndex % GALLERY.length) + GALLERY.length) % GALLERY.length].label : wallpaperLabel(this.wallMode);
           var headers = {
-            hide: ["Ocultar apps", (summary.apps + summary.inputs) + " ocultas", "OK oculta o muestra \u00b7 Atr\u00e1s vuelve"],
-            edit: ["Favoritas", this.shelf().length + " en el dock", "OK a\u00f1ade o quita \u00b7 Atr\u00e1s vuelve"],
-            reorder: ["Reordenar favoritas", this.moving ? "Moviendo" : "", "OK coge o suelta \u00b7 izquierda y derecha mueven \u00b7 Atr\u00e1s vuelve"],
-            wall: ["Fondo", "Actual: " + wallpaperLabel(this.wallMode), "OK aplica \u00b7 Atr\u00e1s vuelve"]
+            hide: ["Hide apps", (summary.apps + summary.inputs) + " hidden", "OK hides or shows \u00b7 Back returns"],
+            edit: ["Favorites", this.shelf().length + " in the dock", "OK adds or removes \u00b7 Back returns"],
+            reorder: ["Reorder favorites", this.moving ? "Moving" : "", "OK picks up or drops \u00b7 left and right move \u00b7 Back returns"],
+            wall: ["Wallpaper", "Current: " + wallpaperLabel(this.wallMode), "OK applies \u00b7 Back returns"]
           };
           var header = headers[this.view];
           if (header) {
@@ -793,10 +1064,10 @@
             nodes.push(h("div", { style: box(105, this.view === "reorder" ? 1024 : 1000, 1700, 34, { fontSize: 24, lineHeight: 34, color: "rgba(255,255,255,.6)", textShadow: TS }) }, [header[2]]));
           }
 
-          // --- Preferencias: a tvOS Settings list on the left, a preview of the focused row on the right ---
+          // --- Preferences: a tvOS Settings list on the left, a preview of the focused row on the right ---
           if (this.view === "prefs") {
             var row = this.zone === "shelf" ? this.index : 0;
-            var values = [(summary.apps + summary.inputs) + " ocultas", this.shelf().length + " en el dock", "", wallpaperLabel(this.wallMode), this.autoSwitch ? "S\u00ed" : "No", VERSION];
+            var values = [(summary.apps + summary.inputs) + " hidden", this.shelf().length + " in the dock", "", wallpaperLabel(this.wallMode), this.autoSwitch ? "On" : "Off", VERSION];
             PREF_ROWS.forEach(function (label, i) {
               var f = vm.zone === "shelf" && vm.index === i, y = 200 + i * 108, last = i >= 4;   // no sub-screen behind these rows
               nodes.push(h("div", {
@@ -817,7 +1088,7 @@
             var px = 976, py = 231;
             if (row === 0) {
               nodes.push(h("div", { style: box(px, py, 700, 130, { fontSize: 120, lineHeight: 130, letterSpacing: -3, color: "#FFFFFF", textShadow: TS }) }, [String(summary.apps + summary.inputs)]));
-              nodes.push(text(px + 4, py + 150, 28, "ocultas \u00b7 " + summary.apps + " apps y " + summary.inputs + " entradas", "rgba(255,255,255,.8)"));
+              nodes.push(text(px + 4, py + 150, 28, "hidden \u00b7 " + summary.apps + " apps and " + summary.inputs + " inputs", "rgba(255,255,255,.8)"));
               nodes.push(h("div", { style: box(px + 4, py + 210, 800, 260, {
                 fontSize: 23, lineHeight: 36, color: "rgba(255,255,255,.5)", whiteSpace: "normal", overflow: "hidden"
               }) }, [summary.names.join(" \u00b7 ")]));
@@ -832,37 +1103,39 @@
                 }) }, []));
                 if (row === 2) nodes.push(h("div", { style: box(tx, ty + 160, 250, 36, { textAlign: "center", fontSize: 26, lineHeight: 36, color: "rgba(255,255,255,.75)" }) }, [String(i + 1)]));
               });
-              nodes.push(text(px, 658, 24, row === 2 ? "El orden en que aparecen en el dock" : "Las apps que aparecen en el dock de Inicio", "rgba(255,255,255,.55)"));
+              nodes.push(text(px, 658, 24, row === 2 ? "The order they appear in the dock" : "The apps shown in the Home dock", "rgba(255,255,255,.55)"));
             } else if (row === 3) {
               var thumb = this.bgA ? this.bgA.replace(WALL_BASE, WALL_BASE + "thumb/") : "";
               nodes.push(h("div", { style: box(px, py, 720, 405, {
                 borderRadius: 18, overflow: "hidden", backgroundColor: "#0B0C0F",
                 backgroundImage: thumb ? "url(" + JSON.stringify(thumb) + ")" : "none", backgroundSize: "cover", backgroundPosition: "center"
               }) }, []));
-              nodes.push(text(px, py + 421, 28, this.wallMode === "gallery" ? "Galer\u00eda \u00b7 ahora: " + currentLabel : this.wallMode === "none" ? "Sin fondo" : currentLabel, "#FFFFFF"));
-              nodes.push(text(px, py + 461, 23, this.wallMode === "gallery" ? "Cambia cada 10 min y al volver de una app" : "Fondo fijo", "rgba(255,255,255,.55)"));
+              nodes.push(text(px, py + 421, 28, this.wallMode === "gallery" ? "Gallery \u00b7 now: " + currentLabel : this.wallMode === "none" ? "No wallpaper" : currentLabel, "#FFFFFF"));
+              nodes.push(text(px, py + 461, 23, this.wallMode === "gallery" ? "Changes every 10 min and when you leave an app" : "Fixed wallpaper", "rgba(255,255,255,.55)"));
             } else if (row === 4) {
-              nodes.push(text(px, py + 10, 40, this.autoSwitch ? "Activado" : "Desactivado", "#FFFFFF"));
-              nodes.push(text(px, py + 100, 25, "Al encender la Switch 2 o la Switch con el home en pantalla,", "rgba(255,255,255,.75)"));
-              nodes.push(text(px, py + 140, 25, "la TV cambia a su entrada a los " + AUTO_SWITCH_MS / 1000 + " segundos.", "rgba(255,255,255,.75)"));
-              nodes.push(text(px, py + 196, 24, "OK cambia ya \u00b7 cualquier otra tecla lo cancela", "rgba(255,255,255,.55)"));
-              nodes.push(text(px, py + 264, 24, "OK activa o desactiva", "rgba(255,255,255,.5)"));
+              nodes.push(text(px, py + 10, 40, this.autoSwitch ? "On" : "Off", "#FFFFFF"));
+              var watched = this.autoInputNames();
+              nodes.push(text(px, py + 100, 25, watched.length ? "When " + watched.join(" or ") + " turns on while the home is up,"
+                : "No HDMI device with HDMI-CEC found yet.", "rgba(255,255,255,.75)"));
+              nodes.push(text(px, py + 140, 25, "the TV switches to its input after " + AUTO_SWITCH_MS / 1000 + " seconds.", "rgba(255,255,255,.75)"));
+              nodes.push(text(px, py + 196, 24, "OK switches now \u00b7 any other key cancels", "rgba(255,255,255,.55)"));
+              nodes.push(text(px, py + 264, 24, "OK turns it on or off", "rgba(255,255,255,.5)"));
             } else {
               nodes.push(text(px, py + 10, 40, "Minimal Glass " + VERSION, "#FFFFFF"));
-              nodes.push(text(px, py + 100, 25, "Home nativo propio sobre la base MIT de Free My TV", "rgba(255,255,255,.75)"));
-              nodes.push(text(px, py + 148, 25, GALLERY.length + " fondos guardados en la propia TV", "rgba(255,255,255,.75)"));
-              nodes.push(text(px, py + 196, 25, "Sin red: datos del SDK local del motor", "rgba(255,255,255,.75)"));
+              nodes.push(text(px, py + 100, 25, "Custom native home built on the MIT-licensed Free My TV", "rgba(255,255,255,.75)"));
+              nodes.push(text(px, py + 148, 25, GALLERY.length + " wallpapers stored on the TV itself", "rgba(255,255,255,.75)"));
+              nodes.push(text(px, py + 196, 25, "Offline: data from the engine's local SDK", "rgba(255,255,255,.75)"));
               nodes.push(text(px, py + 264, 24, this.status, "rgba(255,255,255,.5)"));
               var log = this.eulaLog;
               if (log) {
                 var what = log.page === "privacyPolicy"
-                  ? "privacyPolicy (" + (log.from || "?") + ") \u00b7 nuevos: " + JSON.stringify(log.newIds || []) + " \u00b7 actualizados: " + JSON.stringify(log.updatedIds || [])
-                  : "eulaNotice \u00b7 " + (log.closed ? "cerrado solo" : "se dej\u00f3 abierto") + " tras " + log.tries + " comprobaciones";
+                  ? "privacyPolicy (" + (log.from || "?") + ") \u00b7 new: " + JSON.stringify(log.newIds || []) + " \u00b7 updated: " + JSON.stringify(log.updatedIds || [])
+                  : "eulaNotice \u00b7 " + (log.closed ? "closed automatically" : "left open") + " after " + log.tries + " checks";
                 nodes.push(h("div", { style: box(px, py + 360, 820, 130, { fontSize: 22, lineHeight: 32, color: "rgba(255,255,255,.5)", whiteSpace: "normal", overflow: "hidden" }) },
-                  ["Consentimientos VIDAA " + log.at + ": " + what]));
+                  ["VIDAA consents " + log.at + ": " + what]));
               }
               var live = this.inputTiles(true).filter(function (t) { return t.__live; }).map(function (t) { return t.appName; });
-              nodes.push(text(px, py + 312, 24, "Entradas con se\u00f1al: " + (live.join(", ") || "ninguna"), "rgba(255,255,255,.5)"));
+              nodes.push(text(px, py + 312, 24, "Inputs with signal: " + (live.join(", ") || "none"), "rgba(255,255,255,.5)"));
             }
           }
 
@@ -886,11 +1159,13 @@
             var tw = 250, th = 150;
             var tx = 105 + (cell ? cell.col : shelf ? i : i % 6) * 292;
             var ty = cell ? 200 + (cell.row - rowStart) * 212 : shelf ? 821 : (sub ? 260 : 200) + Math.floor(i / 6) * 212;
-            var icon = item.wall ? (item.thumb ? WALL_BASE + "thumb/" + item.thumb : "") : isApp && vm.localIcon(item);
+            var input = isApp && item.__alvidaaSource ? item : null;
+            var icon = item.wall ? (item.thumb ? WALL_BASE + "thumb/" + item.thumb : "") : isApp && !input && vm.localIcon(item);
             var lifted = vm.view === "reorder" && vm.moving && focused;
             var more = {
               borderRadius: 18, textAlign: "center", overflow: "hidden",
-              backgroundColor: icon ? "rgba(255,255,255,.07)" : focused ? "rgba(255,255,255,.30)" : "rgba(255,255,255,.10)",
+              backgroundColor: input ? (focused ? "#2C2C2E" : "#1C1C1E") :   // the app tiles' dark style
+                icon ? "rgba(255,255,255,.07)" : focused ? "rgba(255,255,255,.30)" : "rgba(255,255,255,.10)",
               boxShadow: focused ? "0 28px 48px rgba(0,0,0,.45)" : "0 2px 6px rgba(0,0,0,.22)",
               opacity: isHidden ? (focused ? 0.7 : 0.35) : vm.view === "reorder" && vm.moving && !focused ? 0.55 : 1,
               transform: lifted ? "translateY(" + -18 * scale + "px) scale(1.16)" : focused ? "scale(1.10)" : "scale(1)",
@@ -899,7 +1174,24 @@
             };
             var children = [];
             var ink2 = focused ? "#FFFFFF" : "rgba(242,243,245,.78)";
-            if (!icon && value) {
+            if (input) {
+              // the TV's own name for what is plugged in, over the device-type glyph; the port underneath
+              // a name longer than one line (~16 characters at 26px in 230px) wraps to two smaller lines
+              // when there is no port line under it (translated sharing inputs, e.g. "Screen Sharing over Wi-Fi")
+              var twoLines = !input.__port && String(label).length > 15;
+              var nameY = input.__port ? 80 : twoLines ? 72 : 90;
+              children.push(h("div", { style: box((tw - 56) / 2, input.__port ? 18 : twoLines ? 14 : 24, 56, 56, {
+                backgroundImage: "url(" + JSON.stringify(input.__glyph) + ")",
+                backgroundSize: "100% 100%", backgroundRepeat: "no-repeat"
+              }) }, []));
+              children.push(h("div", { style: box(10, nameY, tw - 20, twoLines ? 54 : 34, twoLines
+                ? { fontSize: 21, lineHeight: 27, color: "#FFFFFF", whiteSpace: "normal", overflow: "hidden" }
+                : { fontSize: 26, lineHeight: 34, color: "#FFFFFF", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" })
+              }, [label]));
+              if (input.__port) children.push(h("div", { style: box(10, nameY + 34, tw - 20, 26, {
+                fontSize: 19, lineHeight: 26, color: "rgba(242,243,245,.55)", whiteSpace: "nowrap", overflow: "hidden"
+              }) }, [input.__port]));
+            } else if (!icon && value) {
               children.push(h("div", { style: box(8, th / 2 - 40, tw - 16, 40, {
                 fontSize: 26, lineHeight: 40, color: ink2, whiteSpace: "nowrap", overflow: "hidden"
               }) }, [label]));
@@ -960,11 +1252,11 @@
             nodes.push(h("div", { style: box(560, 1010, 800, 52, {
               borderRadius: 26, backgroundColor: "rgba(18,20,26,.85)", textAlign: "center",
               fontSize: 26, lineHeight: 52, color: "#FFFFFF", whiteSpace: "nowrap"
-            }) }, [this.pendingInput.name + " se ha encendido \u00b7 OK cambia ya \u00b7 otra tecla cancela"]));
+            }) }, [this.pendingInput.name + " is on \u00b7 OK switches now \u00b7 any other key cancels"]));
           }
 
           if (!items.length && this.view !== "prefs") {
-            nodes.push(text(104, shelf ? 870 : 320, 28, "Nada por aquí todavía · arriba están Todas y Ajustes", "rgba(242,243,245,.6)"));
+            nodes.push(text(104, shelf ? 870 : 320, 28, "Nothing here yet \u00b7 All and Settings are up top", "rgba(242,243,245,.6)"));
           }
 
           return h("div", { attrs: { id: "minimal-glass-home" }, style: {
@@ -975,7 +1267,7 @@
         } catch (error) {
           root.AlvidaaHomeError = "render: " + String(error && error.message || error);
           return h("div", { style: { position: "absolute", left: "0", top: "0", width: "100%", height: "100%", backgroundColor: "#101318", color: "#F2F3F5", fontSize: "30px", fontFamily: "Arial, sans-serif", padding: "60px" } },
-            ["Error en render: " + String(error && error.message || error)]);
+            ["Render error: " + String(error && error.message || error)]);
         }
       }
     };
